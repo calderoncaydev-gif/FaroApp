@@ -35,7 +35,7 @@ Database: SQLite / Room (optional depending on implementation)
 
 Clone the repository:
 
-git clone https://github.com/your-username/traffic-light-juggler-app.git
+git clone https://github.com/calderoncaydev-gif/FaroApp
 
 
 Open the project in Android Studio
@@ -83,5 +83,5 @@ You may modify and distribute it freely for non-commercial use.
 
 🤝 Author
 
-Developed by [Your Name]
+Developed by [José Miguel Calderón Cayunao]
 Java Android Project
